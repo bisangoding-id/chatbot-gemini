@@ -1,6 +1,6 @@
-# Chatbot WhatsApp: Integrasi Fonnte & Google Gemini AI
+# Chatbot WhatsApp: Integrasi Whatsapp API & Google Gemini AI
 
-Proyek ini merupakan jembatan integrasi antara **Fonnte (WhatsApp Gateway)** dan **Google Gemini AI** untuk menciptakan asisten virtual yang cerdas. Dengan menggabungkan teknologi Webhook dari Fonnte dan kecerdasan buatan dari Gemini, kita dapat membangun chatbot yang mampu memahami dan merespons pesan pelanggan secara kontekstual dan otomatis.
+Repository ini membahas proses integrasi **WhatsApp APIGateway** dan **Google Gemini AI** untuk menciptakan asisten virtual (Chatbot) yang cerdas. Dengan menggabungkan teknologi Webhook dan kecerdasan buatan dari Gemini, kita dapat membangun chatbot yang mampu memahami dan merespons pesan pelanggan secara kontekstual dan otomatis.
 
 ## 🛠️ Prasyarat
 Sebelum menggunakan proyek ini, pastikan kita telah menyiapkan komponen-komponen berikut:
@@ -19,7 +19,7 @@ Sebelum menggunakan proyek ini, pastikan kita telah menyiapkan komponen-komponen
 Sistem ini bekerja dengan alur yang sangat sederhana: pesan yang dikirim oleh pengguna ke nomor WhatsApp kita akan ditangkap oleh Fonnte, lalu diteruskan ke server kita melalui **Webhook**. Di sisi server, teks tersebut diproses oleh **Google Gemini API** untuk mendapatkan jawaban yang paling relevan. Setelah jawaban didapatkan, server akan memerintahkan **Fonnte API** untuk mengirimkan kembali pesan tersebut ke pengguna secara otomatis.
 
 ## ⚠️ Disclaimer Penting
-Seluruh isi dari proyek ini ditujukan murni untuk **tujuan edukasi, pembelajaran koding, dan pengujian (development)**. 
+Seluruh isi dari proyek ini ditujukan murni untuk **tujuan edukasi dan pengujian (development)**. 
 
 * **Kebutuhan Produksi:** Jika kita berencana membangun sistem untuk kebutuhan korporasi, skala bisnis besar, pengiriman pesan massal bervolume tinggi, atau aplikasi perbankan, sangat disarankan bagi kita untuk beralih menggunakan **WhatsApp Business API Resmi**. Hal ini penting untuk menjamin keamanan data, stabilitas layanan, dan kepatuhan penuh terhadap kebijakan Meta.
 * **Kebijakan WhatsApp:** Mari kita gunakan layanan ini secara bijak dan bertanggung jawab guna menghindari risiko pemblokiran nomor akibat aktivitas yang terdeteksi sebagai spam atau pelanggaran aturan lainnya.
@@ -30,9 +30,9 @@ Kita sangat terbuka bagi siapa saja yang ingin melakukan *Fork*, mendiskusikan f
 ---
 *Dibuat untuk tujuan pembelajaran bersama dalam eksplorasi teknologi AI dan Messaging.*
 
-## Tutorial Lengkap
+## Materi Lengkap
 
-Panduan lengkap pembuatan WhatsApp Bot ini dapat dilihat di:
+Materi lengkap pembuatan WhatsApp Bot ini dapat dilihat di:
 
 - **YouTube Playlist:**  
   https://www.youtube.com/playlist?list=PL0xxlUJSOUAoGCfkJazP94D1PbB9NQl5-
