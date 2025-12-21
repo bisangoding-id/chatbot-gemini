@@ -1,6 +1,6 @@
 # Chatbot WhatsApp: Integrasi Whatsapp API & Google Gemini AI
 
-Repository ini membahas proses integrasi **WhatsApp APIGateway** dan **Google Gemini AI** untuk menciptakan asisten virtual (Chatbot) yang cerdas. Dengan menggabungkan teknologi Webhook dan kecerdasan buatan dari Gemini, kita dapat membangun chatbot yang mampu memahami dan merespons pesan pelanggan secara kontekstual dan otomatis.
+Repository ini membahas proses integrasi **WhatsApp API Gateway** dan **Google Gemini AI** untuk menciptakan asisten virtual (Chatbot) yang cerdas. Dengan menggabungkan teknologi Webhook dan kecerdasan buatan dari Gemini, kita dapat membangun chatbot yang mampu memahami dan merespons pesan secara kontekstual dan otomatis.
 
 ## 🛠️ Prasyarat
 Sebelum menggunakan proyek ini, pastikan kita telah menyiapkan komponen-komponen berikut:
