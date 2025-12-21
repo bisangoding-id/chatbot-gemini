@@ -29,3 +29,14 @@ Kita sangat terbuka bagi siapa saja yang ingin melakukan *Fork*, mendiskusikan f
 
 ---
 *Dibuat untuk tujuan pembelajaran bersama dalam eksplorasi teknologi AI dan Messaging.*
+
+## Tutorial Lengkap
+
+Panduan lengkap pembuatan WhatsApp Bot ini dapat dilihat di:
+
+- **YouTube Playlist:**  
+  https://www.youtube.com/playlist?list=PL0xxlUJSOUAoGCfkJazP94D1PbB9NQl5-
+  
+- **Website :**  
+  https://www.bisangoding.id
+
